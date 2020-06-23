@@ -1,1 +1,1 @@
-Hello this is a test for wiki
+Hello this is a test for wiki [MakeUp](MakeUpSite)
